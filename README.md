@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋, I'm Rahul
 
-<!--
-**rahulvarat/rahulvarat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 Who I Am
+I am a consistent and hardworking developer passionate about problem-solving and software development.
+I believe in discipline over motivation and continuous self-improvement.
 
-Here are some ideas to get you started:
+- 💪 Strong focus on Data Structures & Algorithms
+- 🚀 Learning Full Stack Development
+- 📚 Daily learner
+- 🎯 Goal: Become a Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I’m Currently Working On
+- 🔥 Solving DSA problems daily
+- 🌐 Learning Full Stack Development
+- 💻 Building real-world projects
+- 📖 Improving Operating System & Core Subjects
+
+---
+
+## 🛠 Tools & Technologies
+- 💻 Languages: C++, C, JavaScript
+- 🌐 Frontend: HTML, CSS (Learning React)
+- 🖥 Backend: Learning Node.js
+- 🛢 Database: Learning MongoDB
+- 🛠 Tools: Git, GitHub, VS Code
+
+---
+
+## 📫 How to Reach Me
+- 📧 Email: yourmail@gmail.com
+- 💼 LinkedIn: https://linkedin.com/in/yourprofile
+
+---
+
+⭐ Consistency + Hard Work = Success
+
