@@ -1,38 +1,36 @@
 # Hi 👋, I'm Rahul
 
-## 👨‍💻 Who I Am
-I am a consistent and hardworking developer passionate about problem-solving and software development.
-I believe in discipline over motivation and continuous self-improvement.
+## 👨‍💻 About Me
+Consistent and hardworking developer focused on problem-solving and software development.  
+Building discipline through daily coding and continuous learning.
 
 - 💪 Strong focus on Data Structures & Algorithms
 - 🚀 Learning Full Stack Development
-- 📚 Daily learner
+- 📚 Improving Core Computer Science Subjects
 - 🎯 Goal: Become a Software Engineer
 
 ---
 
-## 🚀 What I’m Currently Working On
-- 🔥 Solving DSA problems daily
-- 🌐 Learning Full Stack Development
+## 🚀 Currently Working On
+- 🔥 Daily DSA practice
+- 🌐 Full Stack Development (MERN Stack)
 - 💻 Building real-world projects
-- 📖 Improving Operating System & Core Subjects
 
 ---
 
-## 🛠 Tools & Technologies
+## 🛠 Tech Stack
 - 💻 Languages: C++, C, JavaScript
-- 🌐 Frontend: HTML, CSS (Learning React)
-- 🖥 Backend: Learning Node.js
-- 🛢 Database: Learning MongoDB
+- 🌐 Frontend: HTML, CSS, React (Learning)
+- 🖥 Backend: Node.js (Learning)
+- 🛢 Database: MongoDB (Learning)
 - 🛠 Tools: Git, GitHub, VS Code
 
 ---
 
-## 📫 How to Reach Me
+## 📫 Connect With Me
 - 📧 Email: yourmail@gmail.com
 - 💼 LinkedIn: https://linkedin.com/in/yourprofile
 
 ---
 
 ⭐ Consistency + Hard Work = Success
-
